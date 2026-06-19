@@ -1,4 +1,4 @@
-# JavaScript Course for Termux - README.md
+# JavaScript Course for Termux
 
 ```markdown
 # 📚 Complete JavaScript Course for Termux
